@@ -1,0 +1,30 @@
+{
+  "name": "do-chaos",
+  "version": "1.0.4",
+  "description": "Digital ocean spaces provider for Strapi upload plugin",
+  "homepage": "http://strapi.io",
+  "keywords": [
+    "upload",
+    "digitalocean",
+    "spaces",
+    "strapi",
+    "provider"
+  ],
+  "directories": {
+    "lib": "./lib"
+  },
+  "main": "./lib",
+  "dependencies": {
+    "aws-sdk": "2.1350.0",
+    "urijs": "1.19.6"
+  },
+  "strapi": {
+    "isProvider": true
+  },
+  "author": {
+    "email": "assi1122334455@gmail.com",
+    "name": "Timur Lebedev",
+    "url": "https://itlebedev.ru"
+  },
+  "license": "MIT"
+}
